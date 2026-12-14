@@ -1,0 +1,135 @@
+# ============================================================
+#  PROBABLY INVENTION STUDIO  -  EDIT THIS FILE ANYTIME
+# ============================================================
+#  Change any text after the colon, save, and refresh the site.
+#  Lines starting with # are notes and are ignored.
+#  [square brackets] = a section (do not rename them).
+#  Text that runs onto more lines: indent the extra lines.
+#  Blank lines inside "about" make new paragraphs.
+#
+#  BUTTONS  ->  Label | where it goes
+#     Open the app | https://example.com
+#     Ask on WhatsApp | whatsapp: Hi, I'd like to know more
+#     (leave the link empty and the button shows "coming soon")
+#
+#  PICTURES / VIDEOS (optional; hidden until the file exists) ->  file | caption
+#     Put the files in the "assets" folder, e.g.
+#     assets/my-video.mp4 | Caption shown under it
+#
+#  Each product opens as a popup on the home page. "short" is the
+#  label under its icon on the first screen.
+#
+#  ADD A NEW PRODUCT: copy any product section below, give it a
+#  new short name in [brackets], then add that name to the
+#  "products" line in [site].
+# ============================================================
+
+[site]
+name: Probably Invention Studio
+tagline: We make things that probably should exist.
+# Country code + number, digits only. Example India: 919876543210
+whatsapp: 919791448050
+instagram: https://www.instagram.com/probablyinventions/
+# Order of products on the home page:
+products: shadow, designpad, sangam, thirukkural, monk
+disclaimer: Experimental products may be under development. Availability is subject to confirmation.
+
+[home]
+label: Probably Invention Studio
+title: We make things that probably should exist.
+text: Probably Invention Studio is an anonymous, independent invention company. We make digital products, physical products, creative publications and unusual web experiences. Some solve problems. Some create new ones. All are made to exist.
+cta: Explore our products
+products_heading: All products
+
+# ------------------------------------------------------------
+[shadow]
+short: Shadow
+title: Shadow Projector
+category: Physical Product
+status: Accepting enquiries
+blurb: A customisable light projector that casts personalised silhouettes and artwork onto walls.
+headline: Your image. On your wall. Cast in light.
+about: Upload a black and white image, place it on a sample wall, and we build the projector that casts it.
+  The design you place is saved and sent to us on WhatsApp, with its size and position, so we can confirm your order.
+
+  Every projector is made to order. Availability is confirmed after your enquiry.
+buttons:
+  Design yours | shadow-workspace.html
+  Ask on WhatsApp | whatsapp: Hi! I have a question about the Shadow Projector.
+
+# ------------------------------------------------------------
+[designpad]
+short: DesignPad
+title: DesignPad
+category: Digital Product
+status: Beta
+blurb: A digital grid-based workspace that helps architects create, explore and present architectural designs and renders.
+headline: A grid to think in. Then present from.
+about: DesignPad is a grid-based workspace for architects. Sketch, explore options and present designs and renders in one place.
+
+  Try the platform, or ask us to customise it for your studio.
+videos:
+  assets/designpad-1.mp4 | DesignPad demo 1
+  assets/designpad-2.mp4 | DesignPad demo 2
+buttons:
+  Open DesignPad |
+  Customise for your studio | whatsapp: Hi! I'd like DesignPad customised for our studio.
+
+# ------------------------------------------------------------
+[sangam]
+short: Sangam
+title: Sangam Literature Collections
+category: Research / Art Collection
+status: Commissions open
+blurb: A visual reconstruction archive exploring ancient Tamil life through descriptions and clues found in Sangam literature.
+headline: Ancient Tamil life, rebuilt from the poems.
+about: Each piece in the collection starts with a clue in a Sangam poem - a landscape, a ritual, a moment - and rebuilds it visually.
+
+  Want a poem or a scene brought to life? We take commissioned works.
+examples:
+  assets/sangam-1.jpg | Example 1
+  assets/sangam-2.jpg | Example 2
+  assets/sangam-3.jpg | Example 3
+  assets/sangam-4.jpg | Example 4
+buttons:
+  Commission a work | whatsapp: Hi! I'd like to commission a Sangam literature visual.
+
+# ------------------------------------------------------------
+[thirukkural]
+short: Kural
+title: Thirukkural Children's Book
+category: Publication
+status: Commissions open
+blurb: An illustrated approach to introducing the Thirukkural to children through accessible storytelling and visual interpretation.
+headline: Two lines. A whole lesson. Told for children.
+about: The Thirukkural, made accessible to young readers through simple storytelling and illustration.
+
+  Interested in the book, or a custom illustrated edition? Get in touch.
+examples:
+  assets/kural-1.jpg | Sample page 1
+  assets/kural-2.jpg | Sample page 2
+  assets/kural-3.jpg | Sample page 3
+buttons:
+  Commission a work | whatsapp: Hi! I'm interested in the Thirukkural Children's Book.
+
+# ------------------------------------------------------------
+[monk]
+short: Monk Mode
+title: Monk Mode
+category: Free Digital Product
+status: Free
+blurb: A simple, free productivity application designed to help users focus and maintain periods of uninterrupted work.
+headline: One thing. No interruptions.
+about: A simple, free app for long, uninterrupted stretches of focused work. No sign-up.
+buttons:
+  Launch App |
+
+# ------------------------------------------------------------
+[workspace]
+title: Shadow Projector workspace
+help: 1. Upload a black and white image.  2. Drag it into place - pinch or use the sliders to resize.  3. Press Get product.
+intro_message: Hi! I'd like to order a Shadow Projector with my own design.
+button: Get product
+# Optional: paste your Google Apps Script link here to store every design
+# image automatically (see optional-image-storage.gs). Leave empty to skip.
+upload_endpoint:
