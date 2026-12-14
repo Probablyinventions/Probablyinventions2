@@ -37,7 +37,7 @@ disclaimer: Experimental products may be under development. Availability is subj
 [home]
 label: Probably Invention Studio
 title: We make things that probably should exist.
-text: Probably Invention Studio is an anonymous, independent invention company. We make digital products, physical products, creative publications and unusual web experiences. Some solve problems. Some create new ones. All are made to exist.
+text: Probably Invention Studio is an independent invention company. We make digital products, physical products, creative publications and unusual web experiences. Some solve problems. Some create new ones. All are made to exist.
 cta: Explore our products
 products_heading: All products
 
